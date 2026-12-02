@@ -70,3 +70,9 @@ button:disabled{opacity:.5;cursor:default}
 [data-theme=dark] #demo-content :is(input,select,button){background:#442d40;color:#ffe8ef}
 @media(max-width:720px){.bar nav{gap:5px;justify-content:flex-start}nav a{font-size:12px;padding:4px 9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.profile-download{width:100%;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px}
+.profile-download .scrapbook{width:min(100%,270px)}
+.cv-download{position:relative;z-index:1;white-space:nowrap;font-size:14px;padding:9px 12px}
+@media(min-width:721px){.hero{grid-template-columns:1fr 1.12fr;gap:5%}}
+@media(max-width:720px){.profile-download{max-width:390px;justify-self:center;gap:10px}.cv-download{font-size:13px;padding:7px 9px}}
